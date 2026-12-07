@@ -13,6 +13,10 @@ I took all the cryterias and I putted in all the Pokémon that fill each cryteri
 the script just goes to that cryteria list, and checks if the Pokémon is in the list of Pokémon of that cryteria, significantly
 improving the efficiency of the app.
 
+## Where to find each file:
+- HowToGetTheData contains the scripts of the API request and database building
+- App contains the actual files of the app, and a .zip to download and run it
+
 ## The Stack I used
 
 - Python: to do the API requests and build the database
