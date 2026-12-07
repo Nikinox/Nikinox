@@ -1,0 +1,55 @@
+h1{
+    color: red;
+}
+
+#Grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    max-width: 300px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+}
+
+.cell {
+    background-color: #f0f0f0;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 13px;
+    min-height: 70px;
+}
+
+.header-cell {
+    background-color: #ffcb05;
+    border-color: #c7a004;
+    color: #2a75bb;
+}
+
+.game-cell {
+    background-color: #ffffff;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.game-cell:hover {
+    background-color: #e6f2ff;
+}
+
+.pokeball-cell {
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pokeball-cell img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
