@@ -14,7 +14,7 @@ the script just goes to that cryteria list, and checks if the Pokémon is in the
 improving the efficiency of the app.
 
 ## Where to find each file:
-- HowToGetTheData contains the scripts of the API request and database building
+- HowToGetTheData contains the scripts of the API request and data engineering
 - App contains the actual files of the app, and a .zip to download and run it
 
 ## The Stack I used
