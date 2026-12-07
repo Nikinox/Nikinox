@@ -22,5 +22,11 @@ improving the efficiency of the app.
 - Python: to do the API requests and build the database
 - HTML+CSS+JS: To build the app and make it usable
 
+## How To Download It
+- Download the .zip in /App
+- Extract it
+- Click on the .html file
+- (if you want) create a shortcut on your desktop so you can reach it easily
+
 ## Why I built it
 I wanted a quick offline clone of PokéDays grids on my computer.
