@@ -8,13 +8,13 @@ echo "installing the searchbar for files..."
 sudo apt install catfish
 
 echo "installing and setting up ZRAM..."
-sudo apt install zram-config
+sudo apt install zram-config -y
 sudo systemctl enable --now zram-config
 
 echo "installing all the tools..."
 sudo apt install flatpak -y
 sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-sudo apt install gimp vlc podman distrobox balena-etcher
+sudo apt install gimp vlc podman distrobox balena-etcher -y
 flatpak install -y flathub io.github.dvlv.boxbuddy
 sudo apt install neofetch xournalpp bpytop psensor
 wget https://desktop.turbowarp.org/deb/turbowarp-desktop_latest_amd64.deb -O turbowarp.deb
@@ -29,8 +29,8 @@ echo "setting up VS code..."
 wget -qO- https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -
 sudo add-apt-repository "deb [arch=amd64] https://packages.microsoft.com/repos/code stable main"
 sudo apt update
-sudo apt install code
-sudo apt install build-essential python3-tk python3-numpy
+sudo apt install code -y
+sudo apt install build-essential python3-tk python3-numpy -y
 code --install-extension ms-vscode.cpptools
 code --install-extension ms-python.python
 code --install-extension formulahendry.code-runner
