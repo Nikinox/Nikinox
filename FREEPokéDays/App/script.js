@@ -39,8 +39,12 @@ function getIntersectedPokemon(key1, key2) {
 }
 
 function getRandomElements(arr, count) {
-  const shuffled = [...arr].sort(() => 0.5 - Math.random());
-  return shuffled.slice(0, count);
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy.slice(0, count);
 }
 
 function generateValidBoard() {
@@ -49,8 +53,10 @@ function generateValidBoard() {
   let rows, cols;
 
   while (!validBoard) {
-    rows = getRandomElements(allKeys, 3);
-    cols = getRandomElements(allKeys, 3);
+    const picked = getRandomElements(allKeys, 6);
+    rows = picked.slice(0, 3);
+    cols = picked.slice(3, 6);
+
     let isCurrentBoardValid = true;
 
     for (const rowKey of rows) {
