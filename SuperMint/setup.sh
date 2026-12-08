@@ -18,7 +18,7 @@ sudo apt install gimp vlc podman distrobox balena-etcher
 flatpak install -y flathub io.github.dvlv.boxbuddy
 sudo apt install neofetch xournalpp bpytop psensor
 wget https://desktop.turbowarp.org/deb/turbowarp-desktop_latest_amd64.deb -O turbowarp.deb
-sudo apt install ./turbowarp.deb -ys
+sudo apt install ./turbowarp.deb -y
 pip install sounddevice pynput --break-system-packages
 
 
