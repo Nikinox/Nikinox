@@ -1,4 +1,4 @@
-# FREEPokéGrids v1.0
+# FREEPokéGrids v1.1
 
 ## What it is
 FREEPokéGrids is a web app that generates you unlimited Pokémon Grids you can fill.
