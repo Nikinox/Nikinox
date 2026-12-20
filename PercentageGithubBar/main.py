@@ -1,9 +1,9 @@
 import requests
 from bs4 import BeautifulSoup
 
-owner = str(input("enter owner"))
-repo = str(input("enter repo"))
-branch = str(input("enter branch"))
+owner = str(input("enter owner: "))
+repo = str(input("enter repo: "))
+branch = str(input("enter branch: "))
 
 BASE = "https://github.com"
 RAW = "https://raw.githubusercontent.com"
