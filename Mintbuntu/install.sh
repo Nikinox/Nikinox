@@ -99,3 +99,5 @@ sudo apt autoremove --purge -y
 
 echo "LXQt removed. Rebooting now..."
 sudo reboot
+
+#TODO:Test the code in a VM
