@@ -6,13 +6,15 @@
     
     Using Visual Studio Code as my primary editor
 
+    Sometimes build something with JS+HTML+CSS
+
 📚 Currently Working On
 
 nothing
 
 🧩 What This Mega‑Repo Is
 
-This repository is not a single project — it’s my entire development laboratory.
+This repository is not a single project — it’s my entire development historical.
 
 It contains:
 
@@ -63,7 +65,7 @@ Every project lives inside its own directory, and each directory contains only t
 
     README.md — documentation, description, and details about the project
 
-    Single source file — all the code for that project in one place
+    Single source file — all the code for that project in one place (most of the times)
 
 This structure keeps the repository:
 
