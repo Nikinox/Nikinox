@@ -100,3 +100,5 @@ sudo apt autoremove --purge -y
 
 echo "GNOME removed. Rebooting now..."
 sudo reboot
+
+#TODO: test the code in a VM
